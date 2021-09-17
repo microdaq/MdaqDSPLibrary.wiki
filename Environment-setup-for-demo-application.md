@@ -21,9 +21,11 @@ Install MicroDAQ Python support package v1.4 according to instruction: https://p
 ### Setup Code Composer Studio IDE: 
 1. Install PROCESSOR-SDK-RTOS-AM57X - recommended directory is the one which is provided by TI installer e.g c:\ti\
 2. Install Code Composer Studio with support for AM57x family (can be selected in install wizard)
+![Sitara Familly Support](https://github.com/microdaq/MdaqDSPLibrary/raw/main/img/sitara_install.png)
 3. Start Code Composer Studio - software shall discover installed processor SDK - select all and confirm
 
 > If SDK Products(software packages from SDK) are not discovered by Code Composer Studio (CCS) use the following instruction to install products: https://software-dl.ti.com/ccs/esd/documents/ccs_product-installation-selection.html
+![Install Products](https://github.com/microdaq/MdaqDSPLibrary/raw/main/img/products_install.png)
 4.  Repleace SDK_Install_Directory/am57xx-evm-rtos-sdk-src-06.03.02.08/ipc_3_50_04_08/packages/ti/ipc/remoteproc/**rsc_table_vayu_dsp.h** file with file from **ipc_remoteproc** directory.
 5. Import **mdaq_demo** project to Code Composer Studio from GIT with **Project -> Import CCS Projects**
 6. Edit **dsp_load.py** script(which is part of mdaq_demo project) if you use different IP or you will change the name of the project (OPTIONAL)
